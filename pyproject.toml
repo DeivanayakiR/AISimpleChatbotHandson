@@ -1,7 +1,7 @@
 [project]
-name = "memory"
+name = "ai-simple-chatbot-handson"
 version = "0.1.0"
-description = "Add your description here"
+description = "A hands-on AI chatbot project with conversation memory using Python and SQLite."
 readme = "README.md"
 requires-python = ">=3.15"
 dependencies = []
